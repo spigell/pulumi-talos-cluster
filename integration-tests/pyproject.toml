@@ -8,7 +8,7 @@ dependencies = [
   "pytest==9.2.0",
   "jsonschema==4.26.0",
   "pulumi==3.267.0",
-  "pulumi-hcloud==1.43.0",
+  "pulumi-hcloud==1.44.0",
   "ruff==0.17.0",
 ]
 
