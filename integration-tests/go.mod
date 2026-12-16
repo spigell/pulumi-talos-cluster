@@ -7,7 +7,7 @@ replace github.com/spigell/pulumi-talos-cluster/provider => ../provider
 replace github.com/spigell/pulumi-talos-cluster/sdk => ../sdk
 
 require (
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/pulumi/pulumi-hcloud/sdk v1.43.0
 	github.com/pulumi/pulumi/pkg/v3 v3.267.0
 	github.com/pulumi/pulumi/sdk/v3 v3.267.0
