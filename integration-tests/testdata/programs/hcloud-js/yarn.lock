@@ -855,10 +855,10 @@
   dependencies:
     "@pulumi/pulumi" "^3.142.0"
 
-"@pulumi/hcloud@1.44.0":
-  version "1.44.0"
-  resolved "https://registry.yarnpkg.com/@pulumi/hcloud/-/hcloud-1.44.0.tgz#d0d1fe347ffaa9d8db2ae05ed91a110ffce838fd"
-  integrity sha512-AA5gWIqksjmv0x+UoxE+f5+KwyrJvtRhduOsMbevJJZ8Co08RHP6WeYD8oE6jxewyWwnrqoeVjsfl7KVv0LjZg==
+"@pulumi/hcloud@1.45.0":
+  version "1.45.0"
+  resolved "https://registry.yarnpkg.com/@pulumi/hcloud/-/hcloud-1.45.0.tgz#46ba5588dc07f52c71e48ea1a6fa95c325377119"
+  integrity sha512-5VlL38722UqXR+myRpBd17SLUG2HJcZdYp4CKu6nIDmef1P4YuAAFNUmD0tTsgouErVhr3PuKh07Gd/gceri6A==
   dependencies:
     "@pulumi/pulumi" "^3.269.0"
 
