@@ -1,5 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Renovate is disabled for this repository (operator decision of 2026-12-24). Remove enabled: false to turn it back on.",
+  "enabled": false,
   "extends": [
     "github>spigell/my-renovate"
   ],
